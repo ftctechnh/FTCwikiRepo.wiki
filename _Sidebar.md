@@ -1,7 +1,7 @@
 
 [![](images/Home/FIRSTTech_iconHorz_RGB.jpg)](https://ftcforum.firstinspires.org/)
 
-### [FTC Wiki Welcome!](Home)
+### [Getting Started](Home)
 * [FTC Control System](The-FTC-Control-System)
 * [Programming Choices](Choosing-a-Programming-Tool)
 * [Blocks Tutorial](Blocks-Tutorial)
